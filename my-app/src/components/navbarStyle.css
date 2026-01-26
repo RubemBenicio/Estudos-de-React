@@ -1,0 +1,27 @@
+.navbar{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    height: 10vh;
+    background-color: aliceblue;
+    justify-content: center;
+    margin-top: 0;
+    position: absolute;
+}
+.navbar a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10vw;
+    color: black;
+    border: none;
+    transition: 0.5s;
+    text-decoration: none;
+}
+.navbar a:hover{
+    background-color: #cd9232;
+}
+.navbar img{
+    width: 8vw;
+    height: 10vh;
+}
